@@ -458,3 +458,4 @@ h2 i,.hero h1 i{color:inherit}
 .t3d .susan-photo.tilting:before{transform:translate(calc(var(--px,0)*-14px),calc(var(--py,0)*-12px))}
 @media(prefers-reduced-motion:reduce){.card:active{transform:none}}
 .dark h2 i,.on-photo h2 i,.split.dark h2 i{color:var(--gold2)}
+.card .skip{left:auto;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap}
