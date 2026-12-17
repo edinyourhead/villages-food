@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add("js")</script>
-<link rel="stylesheet" href="/site.css?v=20261217k">
+<link rel="stylesheet" href="/site.css?v=20261217m">
 
 </head>
 <body class="food page">
@@ -131,6 +131,18 @@ document.querySelectorAll('form.nf').forEach(function(f){
 var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}})},{rootMargin:'0px 0px -8% 0px'}):null;
 document.querySelectorAll('.reveal,.mask').forEach(function(el){io?io.observe(el):el.classList.add('in');});
 if(location.hash==='#subscribe'){subToggle(true);}
+(function(){var mm=window.matchMedia;if(!mm||!mm('(hover:hover) and (pointer:fine)').matches||mm('(prefers-reduced-motion: reduce)').matches)return;
+  document.documentElement.classList.add('t3d');var cur=null,ev=null,raf=0;
+  function clear(el){el.classList.remove('tilting');['--rx','--ry','--mx','--my','--px','--py'].forEach(function(k){el.style.removeProperty(k);});}
+  function draw(){raf=0;if(!cur||!ev)return;var r=cur.getBoundingClientRect();var x=Math.min(1,Math.max(0,(ev.clientX-r.left)/r.width)),y=Math.min(1,Math.max(0,(ev.clientY-r.top)/r.height));
+    var m=cur.classList.contains('susan-photo')?7:(cur.classList.contains('card')?10:6);var s=cur.style;
+    s.setProperty('--ry',((x-.5)*m).toFixed(2)+'deg');s.setProperty('--rx',((.5-y)*m).toFixed(2)+'deg');
+    s.setProperty('--mx',(x*100).toFixed(1)+'%');s.setProperty('--my',(y*100).toFixed(1)+'%');
+    s.setProperty('--px',((x-.5)*2).toFixed(3));s.setProperty('--py',((y-.5)*2).toFixed(3));}
+  document.addEventListener('pointermove',function(e){var t=e.target&&e.target.closest?e.target.closest('.card,.sqt,.place,.susan-photo'):null;
+    if(t!==cur){if(cur)clear(cur);cur=t;if(cur)cur.classList.add('tilting');}ev=e;if(cur&&!raf)raf=requestAnimationFrame(draw);},{passive:true});
+  document.documentElement.addEventListener('pointerleave',function(){if(cur){clear(cur);cur=null;}});
+})();
 </script>
 </body>
 </html>
