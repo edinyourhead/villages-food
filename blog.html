@@ -7,7 +7,7 @@
 <meta name="description" content="Susan’s weekly guide to The Villages, Florida: weekend events, new restaurant openings, live music on the squares and local tips.">
 <link rel="canonical" href="https://thevillagesfood.com/blog.html">
 <meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#0F2F33">
+<meta name="theme-color" content="#121212">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="The Villages Food">
 <meta property="og:title" content="The Villages Weekly: Things to Do, New Openings and Where to Eat | The Villages Food">
@@ -15,31 +15,38 @@
 <meta property="og:url" content="https://thevillagesfood.com/blog.html">
 <meta property="og:image" content="https://thevillagesfood.com/photo-spanish-springs-night.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add("js")</script>
-<link rel="stylesheet" href="/site.css?v=20261217b">
+<link rel="stylesheet" href="/site.css?v=20261217u">
 
 </head>
-<body class="food">
+<body class="food page">
 <a class="skip" href="#main">Skip to content</a>
-<header class="site-h">
-  <div class="wrap">
-    <a class="brand" href="/" aria-label="The Villages Food home"><b>The Villages <em>Food</em></b><small>Where to eat, tonight</small></a>
-    <nav class="nav" aria-label="Main"><a href="/#restaurants">Restaurants</a><a href="/#tonight" class="hide-m">Tonight</a><a href="/#susan" class="hide-m">Ask Susan</a><a href="/blog.html">The Weekly</a><a href="/#for-business" class="hide-m">For restaurants</a><button class="btn btn-accent" type="button" onclick="subToggle()">Subscribe</button></nav>
+
+<header class="site-h" id="siteH">
+  <div class="wrap hbar">
+    <nav class="hnav" aria-label="Main"><a href="/#restaurants">Restaurants</a><a href="/#tonight">Tonight</a><a href="/blog.html">The Weekly</a></nav>
+    <a class="brand" href="/" aria-label="The Villages Food home"><b>The Villages Food</b><small>Dining guide, Florida</small></a>
+    <nav class="hnav r" aria-label="More"><a href="/#susan">Ask Susan</a><a href="/#for-business">For restaurants</a><button type="button" onclick="subToggle(true)">Subscribe</button></nav>
+    <button class="menu-btn" type="button" onclick="menu(true)" aria-controls="mmenu" aria-expanded="false"><i></i>Menu</button>
   </div>
-  <nav class="mnav" aria-label="Sections"><a href="/#restaurants">Restaurants</a><a href="/#tonight">Tonight</a><a href="/#susan">Ask Susan</a><a href="/blog.html">The Weekly</a><a href="/#for-business">For restaurants</a></nav>
 </header>
+<div class="mmenu" id="mmenu" role="dialog" aria-modal="true" aria-label="Menu">
+  <button class="x" type="button" onclick="menu(false)">Close</button>
+  <nav><a href="/#restaurants" onclick="menu(false)">Restaurants<span>01</span></a><a href="/#tonight" onclick="menu(false)">Tonight<span>02</span></a><a href="/blog.html" onclick="menu(false)">The Weekly<span>03</span></a><a href="/#susan" onclick="menu(false)">Ask Susan<span>04</span></a><a href="/#for-business" onclick="menu(false)">For restaurants<span>05</span></a><a href="#subscribe" onclick="menu(false);subToggle(true);return false">Subscribe<span>06</span></a></nav>
+  <p class="mfoot">The Villages Food. An independent guide to The Villages, Florida.</p>
+</div>
 <div class="sub-panel" id="subscribe" hidden>
-  <div class="sub-in">
-    <button class="sub-x" type="button" aria-label="Close" onclick="subToggle(false)">&times;</button>
-    <h3>Get the Dining Digest</h3>
+  <div class="sub-in" role="dialog" aria-modal="true" aria-labelledby="subH">
+    <button class="sub-x" type="button" onclick="subToggle(false)">Close</button>
+    <span class="kicker">Free every week</span>
+    <h3 id="subH">Get the Dining Digest</h3>
     <p>Susan’s weekly picks: where to eat, what’s on the squares, and what just opened. One email a week. Free.</p>
     <form name="dining-digest" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/" class="sub-form">
   <input type="hidden" name="form-name" value="dining-digest">
   <input type="hidden" name="source" value="header">
   <p class="sub-hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-  <input type="text" name="name" placeholder="First name (optional)" autocomplete="given-name" aria-label="First name (optional)">
-  <input type="email" name="email" placeholder="your@email.com" required autocomplete="email" aria-label="Email address">
+  <input type="text" name="name" placeholder="First name" autocomplete="given-name" aria-label="First name (optional)"><input type="email" name="email" placeholder="Email address" required autocomplete="email" aria-label="Email address">
   <button type="submit">Subscribe</button>
 </form>
   </div>
@@ -47,20 +54,19 @@
 <main id="main">
 <section class="blog-hero">
   <div class="wrap">
-    <span class="eyebrow" style="color:var(--gold2)">The Villages Weekly</span>
-    <h1>What’s happening in The Villages this week</h1>
+    <span class="kicker"><b>The Villages Weekly</b></span>
+    <h1>This week in <i>The Villages.</i></h1>
     <p>Weekend plans, new openings, live music on the squares and the tables worth booking. A new post every week.</p>
-    <div class="byline"><img src="/susan-portrait-sq.jpg" width="64" height="64" alt="AI generated portrait of Susan Whitfield"><div><b>By Susan Whitfield</b><span>Fictional Villages insider. Written with AI, photo AI generated.</span></div></div>
+    <div class="byline"><img src="/susan-portrait-sq.jpg" width="60" height="60" alt="Susan Whitfield"><div><b>By Susan Whitfield</b><span>Your Villages insider</span></div></div>
   </div>
 </section>
 <div class="wrap blog-layout">
   <aside class="toc" aria-label="Recent posts"><h4>Recent posts</h4><div id="toc"></div>
-    <div class="spons" style="margin-top:22px"><div class="l">Get the Weekly by email</div><p class="small" style="margin:6px 0 10px">One friendly email a week. Free.</p><form name="dining-digest" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/" class="sub-form">
+    <div class="spons"><div class="l">Get the Weekly by email</div><p class="small" style="margin:6px 0 10px">One friendly email a week. Free.</p><form name="dining-digest" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/" class="sub-form">
   <input type="hidden" name="form-name" value="dining-digest">
   <input type="hidden" name="source" value="blog">
   <p class="sub-hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-  
-  <input type="email" name="email" placeholder="your@email.com" required autocomplete="email" aria-label="Email address">
+  <input type="email" name="email" placeholder="Email address" required autocomplete="email" aria-label="Email address">
   <button type="submit">Subscribe</button>
 </form></div>
   </aside>
@@ -69,17 +75,18 @@
 </main>
 <footer class="site-f">
   <div class="wrap">
+    <div class="big">The Villages Food</div>
     <div class="cols">
       <div>
-        <h4>The Villages Food</h4>
+        <h4>About</h4>
         <p>An independent local guide made in Central Florida by Eddie Allen Jr. of <a href="https://1920studios.com/" target="_blank" rel="noopener">1920 Studios</a>. Not affiliated with The Villages developer. Always call ahead to confirm hours and details.</p>
-        <p style="margin-top:12px">Sister site: <a href="https://thevillagescatalogue.com/">The Villages Catalogue</a>, find trusted local pros.</p>
+        <p style="margin-top:14px">Sister site: <a href="https://thevillagescatalogue.com/">The Villages Catalogue</a>, find trusted local pros.</p>
       </div>
-      <div><h4>Explore</h4><ul><li><a href="/#restaurants">All restaurants</a></li><li><a href="/#tonight">Tonight on the squares</a></li>
-<li><a href="/town-square-live-music-guide.html">Live music guide</a></li><li><a href="/blog.html">The Villages Weekly</a></li></ul></div>
+      <div><h4>Explore</h4><ul><li><a href="/#restaurants">All restaurants</a></li><li><a href="/#tonight">Tonight on the squares</a></li><li><a href="/town-square-live-music-guide.html">Live music guide</a></li><li><a href="/blog.html">The Villages Weekly</a></li></ul></div>
       <div><h4>For businesses</h4><ul><li><a href="/#for-business">List your restaurant</a></li><li><a href="/#for-business">Sponsor the Weekly</a></li><li><a href="/#faq">Questions</a></li><li><a href="mailto:creative@1920studios.com">creative@1920studios.com</a></li></ul></div>
     </div>
-    <div class="fine">Susan Whitfield is a fictional Villages insider created by Eddie Allen Jr. of 1920 Studios. Her posts are written with AI and her photo is AI generated. Photos: Spanish Springs and Lake Sumter Landing by Tetraeder, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license" target="_blank">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/Category:The_Villages,_Florida" rel="noopener" target="_blank">Wikimedia Commons</a>. &copy; 2026 The Villages Food.</div>
+    <p class="ai-note"><b>About Susan</b>Susan Whitfield is an AI character created by Eddie Allen Jr. of 1920 Studios. Her words and her portrait are made with AI. The restaurants, events and links she shares are real.</p>
+    <div class="fine">Lifestyle photos from <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a> by Alexandra Marta, Anna Fothergill, Sweet Life, Zhanjiang Chen (Unsplash License). They show the feeling of life here, not specific places or people from this guide. Directory photos of food are also from <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a> (Unsplash License) and show the kind of food, not the listed restaurant. Photos of The Villages via Wikimedia Commons: <a href="https://commons.wikimedia.org/wiki/File:Sumter_Landing%2C_The_Villages%2C_FL_-_panoramio.jpg" target="_blank" rel="noopener">Lake Sumter Landing at night</a> by royt314, <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener license">CC BY-SA 3.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Oranges_for_sale_at_a_farmers_market_in_The_Villages_Florida.jpg" target="_blank" rel="noopener">Farmers market</a> by Whoisjohngalt, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a>; <a href="https://commons.wikimedia.org/wiki/File:Spanish_springs_entrance_arch_the_villages_florida.jpg" target="_blank" rel="noopener">Spanish Springs arch</a> by Connor J. Williams, <a href="https://creativecommons.org/licenses/by/3.0/" target="_blank" rel="noopener license">CC BY 3.0</a>; Spanish Springs at night by Tetraeder, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a>; Lake Sumter Landing pier by Tetraeder, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a>; Spanish Springs by Tetraeder, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener license">CC BY-SA 4.0</a>. &copy; 2026 The Villages Food.</div>
   </div>
 </footer>
 <script>
@@ -88,7 +95,7 @@ const esc=s=>clean(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&
 function postId(p){return 'post-'+(p.image&&p.image.match(/\d{4}-\d\d-\d\d/)?p.image.match(/\d{4}-\d\d-\d\d/)[0]:String(p.title).toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,40));}
 function render(b){
   const P=(b&&b.posts)||[];if(!P.length){document.getElementById('posts').innerHTML='<p>New posts are on the way. Check back soon.</p>';return;}
-  document.getElementById('toc').innerHTML=P.slice(0,12).map(p=>`<a href="#${postId(p)}"><span class="d">${esc(String(p.date||'').split('\u00b7')[0])}</span>${esc(p.title)}</a>`).join('');
+  document.getElementById('toc').innerHTML=P.slice(0,12).map(p=>`<a href="#${postId(p)}">${p.image?`<img src="/${esc(p.image)}" alt="" width="64" height="64" loading="lazy">`:''}<span><span class="d">${esc(String(p.date||'').split('\u00b7')[0])}</span>${esc(p.title)}</span></a>`).join('');
   document.getElementById('posts').innerHTML=P.map((p,i)=>`<article class="post" id="${postId(p)}">
     <h2>${esc(p.title)}</h2><div class="date">${esc(p.date||'')}</div>${clean(p.body||'')}
     ${i===0?'<div class="spons"><div class="l">Sponsor this spot</div>Want your restaurant featured here in the Weekly? <a href="/#for-business">See sponsor options</a>.</div>':''}
@@ -99,15 +106,44 @@ function render(b){
 }
 fetch('/blog.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(render).catch(()=>render(null));
 </script>
-<script id="sub-js">
-function subToggle(show){var p=document.getElementById('subscribe');if(!p)return;if(show===undefined)show=p.hidden;p.hidden=!show;if(show){var e=p.querySelector('input[type=email]');if(e)setTimeout(function(){e.focus()},50);}}
+<script>
+function subToggle(show){var p=document.getElementById('subscribe');if(!p)return;if(show===undefined)show=p.hidden;p.hidden=!show;document.body.style.overflow=show?'hidden':'';if(show){var e=p.querySelector('input[type=email]');if(e)setTimeout(function(){e.focus()},60);}}
+function menu(open){var m=document.getElementById('mmenu');if(!m)return;m.classList.toggle('open',open);document.body.style.overflow=open?'hidden':'';var b=document.querySelector('.menu-btn');if(b)b.setAttribute('aria-expanded',open);}
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){subToggle(false);menu(false);}});
+document.getElementById('subscribe').addEventListener('click',function(e){if(e.target===this)subToggle(false);});
 document.addEventListener('submit',function(ev){var f=ev.target;if(!f.classList||!f.classList.contains('sub-form'))return;ev.preventDefault();
-  var b=f.querySelector('button');if(b){b.disabled=true;b.textContent='Sending...';}
+  var b=f.querySelector('button');if(b){b.disabled=true;b.textContent='Sending';}
   fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
-  .then(function(r){if(!r.ok)throw 0;f.outerHTML='<div class="sub-thanks">You&rsquo;re on the list. Thanks for signing up, neighbor. Susan</div>';})
+  .then(function(r){if(!r.ok)throw 0;f.outerHTML='<div class="sub-thanks">You\u2019re on the list. Thank you, neighbor. Susan</div>';})
   .catch(function(){if(b){b.disabled=false;b.textContent='Subscribe';}var m=f.querySelector('.sub-err');if(!m){m=document.createElement('div');m.className='sub-err';f.appendChild(m);}m.textContent='That did not go through. Please try again.';});
 });
+document.querySelectorAll('form.nf').forEach(function(f){
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var b=f.querySelector('button[type=submit]');var t=b?b.textContent:'';if(b){b.disabled=true;b.textContent='Sending';}
+    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
+    .then(function(r){if(!r.ok)throw 0;var ok=document.getElementById(f.dataset.thanks);f.hidden=true;if(ok){ok.hidden=false;ok.focus();}})
+    .catch(function(){if(b){b.disabled=false;b.textContent=t;}var m=f.querySelector('.sub-err');if(!m){m=document.createElement('div');m.className='sub-err';f.appendChild(m);}m.textContent='That did not go through. Please try again, or email creative@1920studios.com.';});
+  });
+});
+(function(){var h=document.getElementById('siteH');var hero=document.querySelector('.hero');
+  function upd(){if(!hero){h.classList.add('solid');return;}h.classList.toggle('solid',window.scrollY>hero.offsetHeight-120);}
+  window.addEventListener('scroll',upd,{passive:true});upd();})();
+var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}})},{rootMargin:'0px 0px -8% 0px'}):null;
+document.querySelectorAll('.reveal,.mask').forEach(function(el){io?io.observe(el):el.classList.add('in');});
 if(location.hash==='#subscribe'){subToggle(true);}
+(function(){var mm=window.matchMedia;if(!mm||!mm('(hover:hover) and (pointer:fine)').matches||mm('(prefers-reduced-motion: reduce)').matches)return;
+  document.documentElement.classList.add('t3d');var cur=null,ev=null,raf=0;
+  function clear(el){el.classList.remove('tilting');['--rx','--ry','--mx','--my','--px','--py'].forEach(function(k){el.style.removeProperty(k);});}
+  function draw(){raf=0;if(!cur||!ev)return;var r=cur.getBoundingClientRect();var x=Math.min(1,Math.max(0,(ev.clientX-r.left)/r.width)),y=Math.min(1,Math.max(0,(ev.clientY-r.top)/r.height));
+    var m=cur.classList.contains('susan-photo')?7:(cur.classList.contains('card')?10:6);var s=cur.style;
+    s.setProperty('--ry',((x-.5)*m).toFixed(2)+'deg');s.setProperty('--rx',((.5-y)*m).toFixed(2)+'deg');
+    s.setProperty('--mx',(x*100).toFixed(1)+'%');s.setProperty('--my',(y*100).toFixed(1)+'%');
+    s.setProperty('--px',((x-.5)*2).toFixed(3));s.setProperty('--py',((y-.5)*2).toFixed(3));}
+  document.addEventListener('pointermove',function(e){var t=e.target&&e.target.closest?e.target.closest('.card:not(.dc),.dc .ph,.sqt,.place,.susan-photo'):null;
+    if(t!==cur){if(cur)clear(cur);cur=t;if(cur)cur.classList.add('tilting');}ev=e;if(cur&&!raf)raf=requestAnimationFrame(draw);},{passive:true});
+  document.documentElement.addEventListener('pointerleave',function(){if(cur){clear(cur);cur=null;}});
+})();
 </script>
 </body>
 </html>
