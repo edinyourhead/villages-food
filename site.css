@@ -195,7 +195,7 @@ h3{font-size:clamp(24px,2.2vw,32px);line-height:1.1}
 .fbar{border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:clamp(28px,3vw,44px)}
 .fbar .chips{padding:8px 0;border-bottom:1px solid var(--line)}
 .fbar .filters{border-bottom:0;padding:8px 0 14px;gap:10px 30px}
-.fbar .fsearch{flex:1 1 240px}
+.fbar .fsearch{flex:1 1 200px}
 /* cards */
 .cards{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,2vw,30px)}
 .card{background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;min-width:0;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
@@ -231,7 +231,7 @@ h3{font-size:clamp(24px,2.2vw,32px);line-height:1.1}
 .call{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font:500 11px/1 var(--sans);letter-spacing:.16em;text-transform:uppercase;padding:13px 16px;transition:background .3s}
 .call:hover{background:var(--accent)}
 @media(max-width:1100px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:760px){.sqs{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.sqs::-webkit-scrollbar{display:none}.sqt{scroll-snap-align:start;aspect-ratio:5/4}.fbar .filters select{flex:1 1 40%}}
+@media(max-width:760px){.sqs{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:80%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.sqs::-webkit-scrollbar{display:none}.sqt{scroll-snap-align:start;aspect-ratio:5/4}.fbar .filters{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 18px;align-items:end}.fbar .fsearch{grid-column:1/-1;min-width:0}.fbar .filters select{width:100%;min-width:0}.fbar .tg{justify-self:start}.fbar .count{margin-left:0;text-align:right;padding:12px 0}}
 @media(max-width:640px){.cards{grid-template-columns:1fr;gap:14px}
   .card{flex-direction:row}.card:hover{transform:none}
   .cv{flex:0 0 96px;aspect-ratio:auto;min-height:100%}
