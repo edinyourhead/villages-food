@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add("js")</script>
-<link rel="stylesheet" href="/site.css?v=20261217h">
+<link rel="stylesheet" href="/site.css?v=20261217i">
 
 </head>
 <body class="food page">
@@ -94,7 +94,7 @@ const esc=s=>clean(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&
 function postId(p){return 'post-'+(p.image&&p.image.match(/\d{4}-\d\d-\d\d/)?p.image.match(/\d{4}-\d\d-\d\d/)[0]:String(p.title).toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,40));}
 function render(b){
   const P=(b&&b.posts)||[];if(!P.length){document.getElementById('posts').innerHTML='<p>New posts are on the way. Check back soon.</p>';return;}
-  document.getElementById('toc').innerHTML=P.slice(0,12).map(p=>`<a href="#${postId(p)}"><span class="d">${esc(String(p.date||'').split('\u00b7')[0])}</span>${esc(p.title)}</a>`).join('');
+  document.getElementById('toc').innerHTML=P.slice(0,12).map(p=>`<a href="#${postId(p)}">${p.image?`<img src="/${esc(p.image)}" alt="" width="64" height="64" loading="lazy">`:''}<span><span class="d">${esc(String(p.date||'').split('\u00b7')[0])}</span>${esc(p.title)}</span></a>`).join('');
   document.getElementById('posts').innerHTML=P.map((p,i)=>`<article class="post" id="${postId(p)}">
     <h2>${esc(p.title)}</h2><div class="date">${esc(p.date||'')}</div>${clean(p.body||'')}
     ${i===0?'<div class="spons"><div class="l">Sponsor this spot</div>Want your restaurant featured here in the Weekly? <a href="/#for-business">See sponsor options</a>.</div>':''}
