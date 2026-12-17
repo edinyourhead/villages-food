@@ -17,7 +17,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://images.unsplash.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <script>document.documentElement.classList.add("js")</script>
-<link rel="stylesheet" href="/site.css?v=20261217s">
+<link rel="stylesheet" href="/site.css?v=20261217t">
 <link rel="preload" as="image" href="https://images.unsplash.com/photo-1549996640-a0dee2d6517f?auto=format&fit=crop&w=1600&q=80" imagesrcset="https://images.unsplash.com/photo-1549996640-a0dee2d6517f?auto=format&fit=crop&w=640&q=80 640w, https://images.unsplash.com/photo-1549996640-a0dee2d6517f?auto=format&fit=crop&w=1080&q=80 1080w, https://images.unsplash.com/photo-1549996640-a0dee2d6517f?auto=format&fit=crop&w=1600&q=80 1600w, https://images.unsplash.com/photo-1549996640-a0dee2d6517f?auto=format&fit=crop&w=2400&q=80 2400w" imagesizes="100vw">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "The Villages Food", "url": "https://thevillagesfood.com/", "email": "creative@1920studios.com", "areaServed": {"@type": "Place", "name": "The Villages, Florida"}, "parentOrganization": {"@type": "Organization", "name": "1920 Studios", "url": "https://1920studios.com/"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where should I eat in The Villages tonight?", "acceptedAnswer": {"@type": "Answer", "text": "Start with the restaurant guide on this page. Filter by town square or plaza, cuisine and golf cart access, then tap Directions. For a lively night, pick a spot on Spanish Springs, Lake Sumter Landing or Brownwood Paddock Square, where there is free live music every night. Call ahead to confirm hours."}}, {"@type": "Question", "name": "Which restaurants in The Villages can I reach by golf cart?", "acceptedAnswer": {"@type": "Answer", "text": "Most restaurants in this guide are marked golf cart friendly. Turn on the Golf cart friendly filter to see only those spots, and check your route before you head out."}}, {"@type": "Question", "name": "Is there free live music in The Villages?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Spanish Springs Town Square, Lake Sumter Landing Market Square and Brownwood Paddock Square each host free live entertainment every night. See the official nightly lineup at thevillagesentertainment.com or read our town square live music guide."}}, {"@type": "Question", "name": "When is the Brownwood Farmers Market?", "acceptedAnswer": {"@type": "Answer", "text": "The Brownwood Farmers Market runs on Saturdays from 9am to 1pm at Brownwood Paddock Square."}}, {"@type": "Question", "name": "Who is Susan Whitfield?", "acceptedAnswer": {"@type": "Answer", "text": "Susan is the voice of this guide, an AI character created by Eddie Allen Jr. of 1920 Studios. The restaurants, events and links she shares are real."}}, {"@type": "Question", "name": "How do I list or update my restaurant?", "acceptedAnswer": {"@type": "Answer", "text": "Every restaurant can have a free listing. Pro is $29 a month and Featured is $99 a month. Use the form in the For restaurants section and we will follow up by email."}}]}</script>
@@ -436,8 +436,8 @@ const ico=k=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICO[k]||I
 function chipsG(){
   const el=document.getElementById('gchips');
   const G=GROUPS.filter(g=>R.some(x=>g[1].test(x.c)));
-  el.innerHTML=[['All','',R.length]].concat(G.map(g=>[g[0],g[0],R.filter(x=>g[1].test(x.c)).length])).map(([l,v,n])=>`<button type="button" class="cat" aria-pressed="${F.g===v}" data-v="${esc(v)}" title="${esc(l)}, ${n}">${ico(l||'All')}<span>${esc(v?(SHORT[l]||l):'All')}</span></button>`).join('');
-  el.querySelectorAll('.cat').forEach(b=>b.onclick=()=>{F.g=(F.g===b.dataset.v?'':b.dataset.v);F.all=false;chipsG();render();});
+  el.innerHTML=[['All','',R.length]].concat(G.map(g=>[g[0],g[0],R.filter(x=>g[1].test(x.c)).length])).map(([l,v,n])=>`<button type="button" class="cbt" aria-pressed="${F.g===v}" data-v="${esc(v)}" title="${esc(l)}, ${n}">${ico(l||'All')}<span>${esc(v?(SHORT[l]||l):'All')}</span></button>`).join('');
+  el.querySelectorAll('.cbt').forEach(b=>b.onclick=()=>{F.g=(F.g===b.dataset.v?'':b.dataset.v);F.all=false;chipsG();render();});
 }
 function renderSq(){
   document.getElementById('sqs').innerHTML=SQ.map(s=>{const P=PLACE[s];const n=AREA_N[s]||0;
@@ -462,16 +462,16 @@ const PH={American:['1568901346375-23c9450c58cd','1550547660-d9450f859349','1544
  'Bars and pubs':['1572116469696-31de0f17cc34','1470337458703-46ad1756a187','1514933651103-005eec06c04b'],
  Sweets:['1501443762994-82bd5dace89a','1563805042-7684c019e1cb','1488900128323-21503983a07e']};
 const cuisOf=x=>{for(const n of TONE){if(grp(n)[1].test(x.c))return n;}return 'American';};
-const hsh=s=>{let h=7;for(const ch of String(s))h=(h*31+ch.charCodeAt(0))>>>0;return h;};
+let PC={};const hsh=s=>{let h=7;for(const ch of String(s))h=(h*31+ch.charCodeAt(0))>>>0;return h;};
 const uph=(id,w,h)=>`https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}&h=${h}&q=70`;
 function photo(id){return `<img src="${uph(id,640,480)}" srcset="${uph(id,480,360)} 480w, ${uph(id,800,600)} 800w" sizes="(max-width:640px) 92vw, (max-width:1100px) 46vw, 24vw" alt="" loading="lazy" decoding="async">`;}
 function card(x){
   const map='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(clean(x.n)+' '+clean(x.a)+' The Villages FL');
   const sq=SQ.includes(x.a),feat=x.tier==='featured',pro=x.tier==='pro',top=x.r&&BEST[x.a]===x.r;
   const k=cuisOf(x),A=PH[k]||PH.American,p=pr(x);
-  const facts=[p?`<span class="pr" aria-label="Price level ${p} of 3">${'$'.repeat(p)}<i>${'$'.repeat(Math.max(0,3-p))}</i></span>`:'',x.cart?'<span>Golf cart friendly</span>':'',top?'<span class="hi">Top rated in this area</span>':'',sq?'<span>On the square</span>':''].filter(Boolean).join('');
+  const facts=[p?`<span class="pr" aria-label="Price level ${p} of 3">${'$'.repeat(p)}<i>${'$'.repeat(Math.max(0,3-p))}</i></span>`:'',x.cart?'<span>Golf cart friendly</span>':'',(top&&(feat||pro))?'<span class="hi">Top rated in this area</span>':'',sq?'<span>On the square</span>':''].filter(Boolean).join('');
   return `<li class="card dc${feat?' feat':''}">
-    <a class="ph" href="${map}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${photo(A[hsh(x.n)%A.length])}<span class="cu">${esc(SHORT[k]||k)}</span>${feat?'<span class="tag">Featured</span>':pro?'<span class="tag">Pro</span>':''}</a>
+    <a class="ph" href="${map}" target="_blank" rel="noopener" tabindex="-1" aria-hidden="true">${photo(A[((PC[k]=(PC[k]??hsh(x.n))+1))%A.length])}<span class="cu">${esc(SHORT[k]||k)}</span>${feat?'<span class="tag">Featured</span>':pro?'<span class="tag">Pro</span>':top?'<span class="tag">Top rated in this area</span>':''}</a>
     <div class="cb"><div class="t1"><h3>${esc(x.n)}</h3>${x.r?`<span class="rt" aria-label="Rated ${Number(x.r).toFixed(1)} out of 5">\u2605 ${Number(x.r).toFixed(1)}</span>`:''}</div>
       <p class="cm">${esc(x.c)} \u00b7 ${esc(x.a)}</p>
       ${facts?`<p class="cf">${facts}</p>`:''}
@@ -492,7 +492,7 @@ function render(){
   document.getElementById('none').hidden=total>0;
   const mb=document.getElementById('moreBtn');mb.parentElement.hidden=show.length>=total;mb.textContent='Show all '+total+' restaurants';
   document.querySelectorAll('#sqs .sqt').forEach(b=>{const on=b.dataset.a===a;b.classList.toggle('on',on);b.setAttribute('aria-pressed',on);});
-  document.getElementById('grid').innerHTML=show.map(card).join('');
+  PC={};document.getElementById('grid').innerHTML=show.map(card).join('');
 }
 function renderEnt(){
   document.getElementById('ent').innerHTML=ENT.map((e,i)=>{
