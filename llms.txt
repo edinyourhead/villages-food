@@ -1,0 +1,14 @@
+# The Villages Food
+
+> An independent dining guide to The Villages, Florida: where to eat by town square and plaza, golf cart access, free nightly live music on the squares, and a weekly local blog. Made by Eddie Allen Jr. of 1920 Studios.
+
+## Key pages
+- [Restaurant guide](https://thevillagesfood.com/#restaurants): local restaurants filtered by area, cuisine and golf cart access
+- [Tonight on the squares](https://thevillagesfood.com/#tonight): free live music every night at Spanish Springs, Lake Sumter Landing and Brownwood Paddock Square
+- [Town square live music guide](https://thevillagesfood.com/town-square-live-music-guide.html)
+- [The Villages Weekly](https://thevillagesfood.com/blog.html): weekly posts on events, openings and dining
+- [For restaurants and sponsors](https://thevillagesfood.com/#for-business): free listing, Pro $29 a month, Featured $99 a month
+
+## Notes
+- Susan Whitfield, the guide's narrator, is a fictional persona. Her posts are written with AI and her photo is AI generated.
+- Sister site: [The Villages Catalogue](https://thevillagescatalogue.com/), a directory of local service pros.
