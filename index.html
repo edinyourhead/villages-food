@@ -3,39 +3,172 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Where to Eat in The Villages, FL Tonight | The Villages Food</title>
-<meta name="description" content="Find restaurants in The Villages, Florida by town square, cuisine and golf cart access. Free live music every night, Susan’s weekly picks and a free dining newsletter.">
-<link rel="canonical" href="https://thevillagesfood.com/">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#0F2F33">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="The Villages Food">
-<meta property="og:title" content="Where to Eat in The Villages, FL Tonight | The Villages Food">
-<meta property="og:description" content="Find restaurants in The Villages, Florida by town square, cuisine and golf cart access. Free live music every night, Susan’s weekly picks and a free dining newsletter.">
-<meta property="og:url" content="https://thevillagesfood.com/">
-<meta property="og:image" content="https://thevillagesfood.com/photo-spanish-springs-night.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add("js")</script>
-<link rel="stylesheet" href="/site.css?v=20261217b">
-<link rel="preload" as="image" href="/photo-spanish-springs-night.jpg">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "name": "The Villages Food", "url": "https://thevillagesfood.com/", "email": "creative@1920studios.com", "areaServed": {"@type": "Place", "name": "The Villages, Florida"}, "parentOrganization": {"@type": "Organization", "name": "1920 Studios", "url": "https://1920studios.com/"}}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Where should I eat in The Villages tonight?", "acceptedAnswer": {"@type": "Answer", "text": "Start with the restaurant guide on this page. Filter by town square or plaza, cuisine and golf cart access, then tap Directions. For a lively night, pick a spot on Spanish Springs, Lake Sumter Landing or Brownwood Paddock Square, where there is free live music every night. Call ahead to confirm hours."}}, {"@type": "Question", "name": "Which restaurants in The Villages can I reach by golf cart?", "acceptedAnswer": {"@type": "Answer", "text": "Most restaurants in this guide are marked golf cart friendly. Turn on the Golf cart friendly filter to see only those spots, and check your route before you head out."}}, {"@type": "Question", "name": "Is there free live music in The Villages?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Spanish Springs Town Square, Lake Sumter Landing Market Square and Brownwood Paddock Square each host free live entertainment every night. See the official nightly lineup at thevillagesentertainment.com or read our town square live music guide."}}, {"@type": "Question", "name": "When is the Brownwood Farmers Market?", "acceptedAnswer": {"@type": "Answer", "text": "The Brownwood Farmers Market runs on Saturdays from 9am to 1pm at Brownwood Paddock Square."}}, {"@type": "Question", "name": "Who is Susan Whitfield?", "acceptedAnswer": {"@type": "Answer", "text": "Susan is a fictional Villages insider created by Eddie Allen Jr. of 1920 Studios. Her posts are written with AI and her photo is AI generated. The restaurants, events and links she shares are real."}}, {"@type": "Question", "name": "How do I list or update my restaurant?", "acceptedAnswer": {"@type": "Answer", "text": "Every restaurant can have a free listing. Pro is $29 a month and Featured is $99 a month. Use the form in the For restaurants section and we will follow up by email."}}]}</script>
+<title>The Villages Food — What's good to eat in The Villages, right now</title>
+<style>
+  :root{
+    --navy:#0B3D5C; --teal:#0E7C86; --green:#2E7D32; --gold:#C9971C;
+    --bg:#F4F7F9; --card:#fff; --ink:#1B2631; --grey:#566573; --line:#D9E2E7;
+    --featured:#FFF6E0;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--ink);font-size:17px;line-height:1.5}
+  a{color:var(--teal);text-decoration:none}
+  .wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+  /* header */
+  header{background:var(--navy);color:#fff;padding:16px 0}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+  .logo{font-size:24px;font-weight:800;letter-spacing:.3px}
+  .logo span{color:var(--gold)}
+  .tagline{color:#BBD3DE;font-size:15px}
+  .clock{background:rgba(255,255,255,.12);padding:8px 14px;border-radius:999px;font-size:15px;font-weight:600}
+  .clock b{color:#9be8b0}
+  /* hero */
+  .hero{background:linear-gradient(180deg,#0E7C86,#0B3D5C);color:#fff;padding:26px 0 22px}
+  .hero h1{font-size:30px;line-height:1.2;margin-bottom:8px}
+  .hero p{color:#dbeef1;font-size:18px;max-width:760px}
+  .search{margin-top:16px;display:flex;gap:10px;flex-wrap:wrap}
+  .search input{flex:1;min-width:240px;padding:14px 16px;border:none;border-radius:10px;font-size:17px}
+  .search button{background:var(--gold);color:#3a2c00;border:none;font-weight:700;font-size:17px;padding:14px 22px;border-radius:10px;cursor:pointer}
+  /* weather strip */
+  .wx{background:#EAF3F6;border-bottom:1px solid var(--line);padding:10px 0;font-size:15px;color:var(--navy)}
+  .wx b{color:var(--green)}
+  /* filter bar */
+  .filters{position:sticky;top:0;z-index:30;background:#fff;border-bottom:1px solid var(--line);padding:12px 0;box-shadow:0 2px 8px rgba(0,0,0,.04)}
+  .frow{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  select{padding:11px 12px;border:1.5px solid var(--line);border-radius:9px;font-size:15px;background:#fff;color:var(--ink)}
+  .toggle{display:inline-flex;align-items:center;gap:7px;border:1.5px solid var(--line);border-radius:999px;padding:9px 14px;cursor:pointer;font-size:15px;font-weight:600;user-select:none;background:#fff}
+  .toggle.on{background:var(--teal);color:#fff;border-color:var(--teal)}
+  .toggle .dot{width:9px;height:9px;border-radius:50%;background:#bbb}
+  .toggle.on .dot{background:#9be8b0}
+  .count{margin-left:auto;color:var(--grey);font-size:15px}
+  /* sections */
+  section{padding:24px 0}
+  h2{font-size:22px;color:var(--navy);margin-bottom:4px}
+  .sub{color:var(--grey);margin-bottom:16px;font-size:15px}
+  /* entertainment */
+  .ent{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .square{background:var(--navy);color:#fff;border-radius:12px;padding:16px}
+  .square h3{font-size:18px;margin-bottom:2px}
+  .square .when{color:#9be8b0;font-size:14px;font-weight:600;margin-bottom:8px}
+  .square .act{font-size:16px;font-weight:700}
+  .square .genre{color:#cde0e6;font-size:14px}
+  /* cards */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 16px 14px;position:relative;transition:.15s}
+  .card.featured{background:var(--featured);border-color:#EAD08A;box-shadow:0 4px 14px rgba(201,151,28,.15)}
+  .card:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(0,0,0,.08)}
+  .badge{position:absolute;top:14px;right:14px;font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.4px}
+  .b-featured{background:var(--gold);color:#3a2c00}
+  .b-pro{background:#DDEBF0;color:var(--navy)}
+  .cname{font-size:20px;font-weight:800;padding-right:80px}
+  .meta{color:var(--grey);font-size:15px;margin:3px 0 10px}
+  .row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+  .pill{font-size:13px;font-weight:700;padding:4px 9px;border-radius:7px}
+  .open{background:#E4F4E6;color:#1d6322}
+  .closed{background:#FBE6E6;color:#9b2222}
+  .hh{background:#FFF1CF;color:#7a5b00}
+  .cart{background:#E7F0FF;color:#13408f}
+  .stars{color:var(--gold);font-weight:800}
+  .hours{font-size:14px;color:var(--ink)}
+  .hhinfo{font-size:14px;color:#7a5b00;background:#FFF8E8;border:1px dashed #E5C76A;border-radius:8px;padding:7px 10px;margin-top:6px}
+  .none{text-align:center;color:var(--grey);padding:40px;font-size:17px}
+  /* claim CTA */
+  .claim{background:var(--navy);color:#fff;border-radius:14px;padding:22px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+  .claim h2{color:#fff}
+  .claim p{color:#cde0e6;font-size:15px;max-width:560px}
+  .btn{background:var(--gold);color:#3a2c00;border:none;font-weight:800;font-size:16px;padding:13px 22px;border-radius:10px;cursor:pointer}
+  .btn.alt{background:#fff;color:var(--navy)}
+  /* newsletter */
+  .news{background:#E8F3E9;border:1px solid #BFE0C4;border-radius:14px;padding:22px;text-align:center}
+  .news h2{color:var(--green)}
+  .news .f{display:flex;gap:10px;max-width:480px;margin:14px auto 0;flex-wrap:wrap}
+  .news input{flex:1;min-width:200px;padding:13px;border:1.5px solid #BFE0C4;border-radius:10px;font-size:16px}
+  /* modal */
+  .modal{position:fixed;inset:0;background:rgba(11,61,92,.55);display:none;align-items:center;justify-content:center;z-index:100;padding:18px}
+  .modal.show{display:flex}
+  .box{background:#fff;border-radius:16px;max-width:560px;width:100%;padding:26px;max-height:90vh;overflow:auto}
+  .box h2{margin-bottom:6px}
+  .tier{border:2px solid var(--line);border-radius:12px;padding:14px;margin-top:12px}
+  .tier.best{border-color:var(--gold);background:var(--featured)}
+  .tier h3{font-size:18px;color:var(--navy);display:flex;justify-content:space-between}
+  .tier .price{color:var(--gold);font-weight:800}
+  .tier ul{margin:8px 0 0 18px;font-size:15px;color:var(--grey)}
+  .x{float:right;font-size:26px;cursor:pointer;color:var(--grey);line-height:1}
+  footer{background:var(--navy);color:#a9c6d3;padding:22px 0;font-size:14px;margin-top:20px}
+  footer b{color:#fff}
+  .demoNote{background:#FFF1CF;color:#7a5b00;font-size:13px;text-align:center;padding:7px}
+  @media(max-width:760px){.grid,.ent{grid-template-columns:1fr}.hero h1{font-size:24px}}
+
+  .buzz{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+  .bz{background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:10px;padding:13px}
+  .bz .dt{color:var(--grey);font-size:12px;font-weight:700;text-transform:uppercase;letter-spacing:.3px}
+  .bz a{font-weight:700;font-size:15px;display:block;margin-top:3px;color:var(--ink)}
+  .bz a:hover{color:var(--teal)}
+  @media(max-width:760px){.buzz{grid-template-columns:1fr}}
+
+  .ups{display:flex;flex-direction:column;gap:8px}
+  .up{display:flex;gap:10px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:10px;padding:11px 13px}
+  .up .tag{font-size:11px;font-weight:800;padding:3px 8px;border-radius:7px;white-space:nowrap;text-transform:uppercase;letter-spacing:.3px}
+  .t-open{background:#E4F4E6;color:#1d6322}.t-close{background:#FBE6E6;color:#9b2222}.t-fix{background:#EAE3F7;color:#5b3aa6}.t-news{background:#E7F0FF;color:#13408f}
+  .up a{font-weight:700;font-size:15px;color:var(--ink)}.up a:hover{color:var(--teal)}
+
+  /* Ask Susan — prominent band */
+  .ask-band{background:linear-gradient(135deg,#E9BC44 0%,#C9971C 55%,#B5851A 100%);padding:30px 0;border-top:3px solid #fff3d6;box-shadow:0 8px 24px rgba(11,61,92,.20);position:relative;z-index:5}
+  .ask-band-in{display:grid;grid-template-columns:1fr 1.15fr;gap:28px;align-items:center}
+  .ask-band-left{display:flex;gap:20px;align-items:center}
+  .ask-band-photo{width:108px;height:108px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 5px 16px rgba(11,61,92,.30);flex-shrink:0}
+  .ask-kicker{display:inline-block;background:var(--navy);color:#fff;font-size:12px;font-weight:800;letter-spacing:1.2px;text-transform:uppercase;padding:5px 13px;border-radius:999px;margin-bottom:9px}
+  .ask-band-h{font-size:44px;line-height:1;color:var(--navy);margin:0 0 8px;font-weight:800;letter-spacing:-.5px}
+  .ask-band-sub{color:#3d2e00;font-size:18px;line-height:1.4;margin:0;max-width:430px;font-weight:600}
+  .ask-band-form{background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.75);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:10px;box-shadow:0 4px 14px rgba(11,61,92,.12)}
+  .ask-band-row{display:flex;gap:10px;flex-wrap:wrap}
+  .ask-band-form input[type=text],.ask-band-form input[type=email]{flex:1;min-width:160px;padding:13px 14px;border:1px solid #e0c47a;border-radius:10px;font-size:16px;font-family:inherit;color:var(--ink);background:#fff}
+  .ask-band-form textarea{width:100%;padding:13px 14px;border:1px solid #e0c47a;border-radius:10px;font-size:16px;font-family:inherit;color:var(--ink);background:#fff;resize:vertical}
+  .ask-band-form input:focus,.ask-band-form textarea:focus{outline:none;border-color:var(--navy)}
+  .ask-band-btn{align-self:stretch;background:var(--navy);color:#fff;border:none;font-weight:800;font-size:18px;padding:15px 22px;border-radius:10px;cursor:pointer;letter-spacing:.3px;transition:.15s}
+  .ask-band-btn:hover{background:#0a3450;transform:translateY(-1px);box-shadow:0 6px 18px rgba(11,61,92,.3)}
+  .ask-hp{position:absolute!important;left:-9999px;top:-9999px}
+  .ask-band-thanks{background:#fff;border-radius:12px;padding:18px 20px;color:var(--navy);font-size:17px;line-height:1.5;font-weight:600;box-shadow:0 4px 14px rgba(11,61,92,.12)}
+  @media(max-width:760px){.ask-band-in{grid-template-columns:1fr;gap:18px}.ask-band-h{font-size:32px}.ask-band-photo{width:84px;height:84px}}
+</style>
+
+<style id="sub-css">
+.sub-btn{display:inline-flex;align-items:center;gap:6px;background:#C9971C;color:#3a2c00!important;border:none;font:inherit;font-weight:800;font-size:15px;padding:9px 16px;border-radius:999px;cursor:pointer;text-decoration:none!important;white-space:nowrap;line-height:1.2;box-shadow:0 2px 8px rgba(0,0,0,.18)}
+.nav .sub-btn{margin-left:16px}
+.sub-btn:hover{filter:brightness(1.06)}
+.sub-panel{background:#fff;border-bottom:3px solid #C9971C;box-shadow:0 6px 18px rgba(11,61,92,.12);position:relative;z-index:40}
+.sub-panel[hidden]{display:none}
+.sub-in{max-width:760px;margin:0 auto;padding:18px}
+.sub-in h3{font-size:20px;color:#0B3D5C;margin:0 0 4px}
+.sub-in p{color:#566573;font-size:15px;margin:0 0 12px}
+.sub-form{display:flex;gap:10px;flex-wrap:wrap}
+.sub-form input[type=text],.sub-form input[type=email]{flex:1;min-width:160px;padding:12px 13px;border:1.5px solid #D9E2E7;border-radius:10px;font-size:16px;font-family:inherit;color:#1B2631;background:#fff}
+.sub-form input:focus{outline:none;border-color:#C9971C}
+.sub-form button{background:#0B3D5C;color:#fff;border:none;font-weight:800;font-size:16px;padding:12px 20px;border-radius:10px;cursor:pointer}
+.sub-hp{position:absolute!important;left:-9999px;top:-9999px}
+.sub-x{float:right;background:none;border:none;font-size:24px;line-height:1;color:#566573;cursor:pointer}
+.sub-thanks{color:#0B3D5C;font-weight:700;font-size:17px;padding:6px 0}
+.sub-err{color:#9b2222;font-size:14px;margin-top:6px}
+</style>
 </head>
-<body class="food">
-<a class="skip" href="#main">Skip to content</a>
-<header class="site-h">
-  <div class="wrap">
-    <a class="brand" href="/" aria-label="The Villages Food home"><b>The Villages <em>Food</em></b><small>Where to eat, tonight</small></a>
-    <nav class="nav" aria-label="Main"><a href="#restaurants">Restaurants</a><a href="#tonight" class="hide-m">Tonight</a><a href="#susan" class="hide-m">Ask Susan</a><a href="/blog.html">The Weekly</a><a href="#for-business" class="hide-m">For restaurants</a><button class="btn btn-accent" type="button" onclick="subToggle()">Subscribe</button></nav>
+<body>
+
+
+
+<header>
+  <div class="wrap top">
+    <div>
+      <div class="logo">The Villages <span>Food</span></div>
+      <div class="tagline">What's good to eat in The Villages, right now.</div>
+    </div>
+    <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap"><a href='https://thevillagescatalogue.com' style='color:#fff;background:rgba(255,255,255,.15);padding:8px 14px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none'>🔧 Services Directory</a><a href='/blog' style='color:#fff;background:rgba(255,255,255,.15);padding:8px 14px;border-radius:999px;font-weight:700;font-size:15px;text-decoration:none'>📝 Blog</a><button type="button" class="sub-btn" onclick="subToggle()" aria-controls="subscribe">&#9993; Subscribe</button><div class="clock" id="clock">🕐 —</div></div>
   </div>
-  <nav class="mnav" aria-label="Sections"><a href="#restaurants">Restaurants</a><a href="#tonight">Tonight</a><a href="#susan">Ask Susan</a><a href="/blog.html">The Weekly</a><a href="#for-business">For restaurants</a></nav>
 </header>
 <div class="sub-panel" id="subscribe" hidden>
   <div class="sub-in">
-    <button class="sub-x" type="button" aria-label="Close" onclick="subToggle(false)">&times;</button>
-    <h3>Get the Dining Digest</h3>
-    <p>Susan’s weekly picks: where to eat, what’s on the squares, and what just opened. One email a week. Free.</p>
+    <button type="button" class="sub-x" aria-label="Close" onclick="subToggle(false)">&times;</button>
+    <h3>Get Susan&rsquo;s Dining Digest</h3>
+    <p>New spots, the best happy hours, and who&rsquo;s playing the squares. Free. Just your email, and a first name if you like.</p>
     <form name="dining-digest" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/" class="sub-form">
   <input type="hidden" name="form-name" value="dining-digest">
   <input type="hidden" name="source" value="header">
@@ -46,196 +179,176 @@
 </form>
   </div>
 </div>
-<main id="main">
-<section class="hero">
-  <img class="bg" src="/photo-spanish-springs-night.jpg" alt="Spanish Springs Town Square in The Villages, Florida, lit up in the evening" width="1324" height="993" fetchpriority="high">
+
+<div class="hero">
   <div class="wrap">
-    <span class="eyebrow">The Villages, Florida dining guide</span>
-    <h1>Where to eat in The Villages, <em>tonight.</em></h1>
-    <p>Real restaurants on every square and plaza, marked for golf cart access, plus free live music and Susan’s weekly picks.</p>
-    <form class="search" role="search" onsubmit="event.preventDefault();go('#restaurants')">
-      <label for="q" class="skip">Search restaurants</label>
-      <input id="q" type="search" placeholder="Try seafood, brunch or Lake Sumter" autocomplete="off">
-      <button class="btn btn-accent" type="submit">Find a table</button>
+    <h1>Find what's open, what's on special, and who's playing tonight.</h1>
+    <p>Every restaurant, bar &amp; cafe in The Villages — with live hours, a happy-hour finder, golf-cart-accessible spots, and tonight's free entertainment at the town squares.</p>
+    <div class="search">
+      <input id="q" type="text" placeholder="Search a restaurant, cuisine, or dish…" oninput="render()">
+      <button onclick="render()">Search</button>
+    </div>
+  </div>
+</div>
+
+
+<section class="ask-band" id="ask-susan">
+  <div class="wrap ask-band-in">
+    <div class="ask-band-left">
+      <img src="susan-ask.jpg" alt="Susan, your Villages insider" class="ask-band-photo">
+      <div>
+        <span class="ask-kicker">Your Villages insider &mdash; on call</span>
+        <h2 class="ask-band-h">Ask Susan</h2>
+        <p class="ask-band-sub">Got a question about The Villages? Need to know what&rsquo;s good or who to call? Ask me &mdash; I probably know a guy.</p>
+      </div>
+    </div>
+    <form name="ask-susan" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" class="ask-band-form" id="askSusanForm" action="/">
+      <input type="hidden" name="form-name" value="ask-susan">
+      <p class="ask-hp"><label>Leave this empty if you're human: <input name="bot-field"></label></p>
+      <div class="ask-band-row">
+        <input type="text" name="name" placeholder="Your name" required>
+        <input type="email" name="email" placeholder="your@email.com" required>
+      </div>
+      <textarea name="question" rows="2" placeholder="Best brunch? A patio with the right breeze? Where to take the grandkids? Ask away…" required></textarea>
+      <button type="submit" class="ask-band-btn">Ask Susan &rarr;</button>
     </form>
-    <div class="quick" aria-label="Popular searches">
-      <button type="button" data-q="Seafood">Seafood</button><button type="button" data-q="Steakhouse">Steakhouse</button>
-      <button type="button" data-q="Italian">Italian</button><button type="button" data-q="Breakfast">Breakfast</button>
-      <button type="button" data-q="Pizza">Pizza</button><button type="button" data-q="Bar">Bars and pubs</button>
+    <div class="ask-band-thanks" id="askSusanThanks" style="display:none">
+      <strong>Thanks, neighbor!</strong> Susan got your question and she'll get back to you. Now go enjoy yourself. &mdash; S.
     </div>
   </div>
-  <div class="credit">Spanish Springs by Tetraeder, CC BY-SA 4.0</div>
 </section>
+<script>
+(function(){
+  var f=document.getElementById('askSusanForm');
+  if(!f) return;
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var body=new URLSearchParams(new FormData(f)).toString();
+    var done=function(){f.style.display='none';document.getElementById('askSusanThanks').style.display='block';};
+    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body}).then(done).catch(done);
+  });
+})();
+</script>
 
-<section class="paths" aria-label="Start here">
-  <div class="wrap paths-grid">
-    <a class="path" href="#restaurants"><span class="ic" aria-hidden="true">🍽️</span><span class="who">Hungry now</span><h3>Find a table</h3><p>Filter by square, cuisine and golf cart access.</p><span class="go">Browse restaurants</span></a>
-    <a class="path" href="#tonight"><span class="ic" aria-hidden="true">🎶</span><span class="who">Visiting or new here</span><h3>Plan a night out</h3><p>Dinner, then free live music on the squares.</p><span class="go">See tonight</span></a>
-    <a class="path" href="#for-business"><span class="ic" aria-hidden="true">⭐</span><span class="who">Own a restaurant</span><h3>Get found</h3><p>Claim your free listing or stand out with Featured.</p><span class="go">List your restaurant</span></a>
-    <a class="path" href="#for-business"><span class="ic" aria-hidden="true">📣</span><span class="who">Want to reach diners</span><h3>Sponsor the Weekly</h3><p>Put your business in front of local readers each week.</p><span class="go">Talk to us</span></a>
+<div class="wx"><div class="wrap" id="wx">🛺 Real Villages spots, all golf-cart accessible — always call ahead for tonight's hours &amp; specials.</div></div>
+
+<div class="filters">
+  <div class="wrap frow">
+    <select id="area" onchange="render()">
+      <option value="">📍 All areas</option>
+    </select>
+    <select id="cat" onchange="render()">
+      <option value="">🍽️ All cuisines</option>
+    </select>
+    <div class="toggle" id="t-open" onclick="tog(this)"><span class="dot"></span>Open now</div>
+    <div class="toggle" id="t-hh" onclick="tog(this)"><span class="dot"></span>Happy hour now</div>
+    <div class="toggle" id="t-cart" onclick="tog(this)"><span class="dot"></span>🛺 Golf-cart accessible</div>
+    <div class="count" id="count"></div>
+  </div>
+</div>
+
+<section>
+  <div class="wrap">
+    <h2>Tonight's Entertainment — Free live music at the squares</h2>
+    <div class="sub">Every square, every night — free. Tap your square for the official lineup.</div>
+    <div class="ent" id="ent"></div>
   </div>
 </section>
 
-<section class="sec" id="restaurants" aria-labelledby="r-h">
+
+<section style="padding-top:4px">
   <div class="wrap">
-    <div class="sec-h">
-      <div><span class="eyebrow">The guide</span><h2 id="r-h" style="margin-top:8px">Restaurants in The Villages</h2>
-      <p>Every listing is a real local spot. Hours change, so please call ahead.</p></div>
-    </div>
+    <h2>📰 Villages Buzz — local headlines</h2>
+    <div class="sub">Handy local links — always pointing back to the original source.</div>
+    <div class="buzz" id="buzz"></div>
   </div>
-  <div class="filters"><div class="wrap frow">
-    <label class="skip" for="area">Area</label><select id="area"><option value="">All areas</option><option value="squares">The three town squares</option></select>
-    <label class="skip" for="cat">Cuisine</label><select id="cat"><option value="">All cuisines</option></select>
-    <button class="tg" id="t-cart" type="button" aria-pressed="false">🛺 Golf cart friendly</button>
-    <span class="count" id="count" aria-live="polite"></span>
-  </div></div>
+</section>
+
+
+<section style="padding-top:4px"><div class="wrap">
+  <h2>📣 Updates — openings, closings &amp; corrections</h2>
+  <div class="sub">What changed this week. We post closings and fix our mistakes here too.</div>
+  <div class="ups" id="ups"></div>
+</div></section>
+
+<section style="padding-top:4px">
   <div class="wrap">
+    <h2>Restaurants &amp; Bars</h2>
+    <div class="sub">Tap a filter above. Featured spots support the site — and get top placement.</div>
     <div class="grid" id="grid"></div>
-    <div class="none" id="none" hidden>No matches yet. Try another area or cuisine, or <a href="#susan">ask Susan</a>.</div>
-    <div class="more"><button class="btn btn-ghost" id="moreBtn" type="button">Show all restaurants</button></div>
+    <div class="none" id="none" style="display:none">No spots match those filters. Try clearing one.</div>
   </div>
 </section>
 
-<section class="sec dark" id="tonight" aria-labelledby="t-h">
-  <div class="wrap">
-    <div class="sec-h"><div><span class="eyebrow">Tonight on the squares</span><h2 id="t-h" style="margin-top:8px">Dinner, then dancing under the lights.</h2>
-      <p>Each town square has free live music every night. Pick a square, grab a table nearby and see who’s playing.</p></div>
-      <a class="btn btn-light" href="/town-square-live-music-guide.html">Read the live music guide</a></div>
-    <div class="tiles" id="ent"></div>
-    <div class="facts">
-      <div class="fact"><b>Every night</b><span>Free live entertainment on all three squares</span></div>
-      <div class="fact"><b>Saturdays, 9am to 1pm</b><span><a href="https://www.thevillages.com/whats-new/health-wellness/visit-brownwood-farmers-market/" target="_blank" rel="noopener" style="color:inherit">Brownwood Farmers Market</a></span></div>
-      <div class="fact"><b>Monthly</b><span><a href="https://www.thevillagesentertainment.com/hometown-market/" target="_blank" rel="noopener" style="color:inherit">Market Nights on the squares</a>, first full week</span></div>
-      <div class="fact"><b>Golf cart friendly</b><span>Most spots in this guide are reachable by cart</span></div>
+<section>
+  <div class="wrap claim">
+    <div>
+      <h2>Own a restaurant in The Villages?</h2>
+      <p>You're probably already listed. Claim your page to add your menu, photos, and happy-hour specials — or feature a daily deal for Villages diners.</p>
     </div>
+    <button class="btn" onclick="openModal()">Claim / Upgrade your listing →</button>
   </div>
 </section>
 
-<section class="sec band" id="susan" aria-labelledby="susan-h">
-  <div class="wrap susan">
-    <div class="susan-photo reveal">
-      <img src="/susan-portrait.jpg" width="900" height="1125" loading="lazy" alt="AI generated portrait of Susan Whitfield, the fictional Villages insider who writes this guide">
-      <div class="sig"><b>Susan Whitfield</b><span>Your Villages insider</span></div>
-    </div>
-    <div class="reveal">
-      <span class="eyebrow">Meet your guide</span>
-      <h2 id="susan-h" style="margin:10px 0 14px">Ask Susan where to eat.</h2>
-      <p class="lead">I’m the friend who always knows where to go. Tell me who’s coming and what you’re craving, and I’ll point you to the right table. The best questions end up in the Weekly.</p>
-      <p class="disclose">Susan is a fictional character created by Eddie Allen Jr. of 1920 Studios. Picture a retired principal who traded Ohio winters for golf carts, pickleball and happy hours. Her words are written with AI and her photo is AI generated. The places she recommends are real.</p>
-      <div class="ask-card">
-        <form name="ask-susan" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/" id="askSusanForm" class="nf" data-thanks="askSusanThanks">
-          <input type="hidden" name="form-name" value="ask-susan">
-          <p class="hp"><label>Leave this empty if you're human: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-          <div class="row">
-            <div><label class="f" for="as-name">Your name</label><input id="as-name" type="text" name="name" required autocomplete="name"></div>
-            <div><label class="f" for="as-email">Email</label><input id="as-email" type="email" name="email" required autocomplete="email"></div>
-          </div>
-          <label class="f" for="as-q">Your question</label>
-          <textarea id="as-q" name="question" rows="3" placeholder="Best brunch? A patio with a breeze? Where to take the grandkids? Ask away." required></textarea>
-          <button class="btn btn-deep" type="submit">Send my question to Susan</button>
-        </form>
-        <div id="askSusanThanks" class="thanks" tabindex="-1" hidden>Got it, thank you! Watch for your answer in the Weekly. Susan</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="weekly" aria-labelledby="w-h">
-  <div class="wrap">
-    <div class="sec-h"><div><span class="eyebrow">The Villages Weekly</span><h2 id="w-h" style="margin-top:8px">Fresh from Susan</h2><p>Weekend plans, new openings and the tables worth booking.</p></div>
-      <a class="btn btn-ghost" href="/blog.html">Read every post</a></div>
-    <div class="posts" id="posts"></div>
-  </div>
-</section>
-
-<section class="sec band" id="news" aria-labelledby="n-h">
-  <div class="wrap">
-    <div class="sec-h"><div><span class="eyebrow">Around town</span><h2 id="n-h" style="margin-top:8px">News and updates</h2></div></div>
-    <div class="news2">
-      <div><h3 style="margin-bottom:12px">Good to know</h3><div class="list" id="buzz"></div></div>
-      <div><h3 style="margin-bottom:12px">Openings, closings and fixes</h3><div class="list" id="ups"></div></div>
-    </div>
-  </div>
-</section>
-
-<section class="sec dark" id="for-business" aria-labelledby="b-h">
-  <div class="wrap biz">
-    <div class="reveal">
-      <span class="eyebrow">For restaurants and sponsors</span>
-      <h2 id="b-h" style="margin:10px 0 14px">Get in front of hungry neighbors.</h2>
-      <p>Locals and visitors use this guide to decide where to eat. Claim your free listing, keep your details right, or stand out with a featured spot.</p>
-      <div class="tiers">
-        <div class="tierc"><h3>Free listing <span>$0</span></h3><ul><li>Your name, cuisine, area and golf cart access</li><li>Send corrections any time</li></ul></div>
-        <div class="tierc"><h3>Pro <span>$29 a month</span></h3><ul><li>Hours and specials kept up to date</li><li>Pro badge on your listing</li></ul></div>
-        <div class="tierc best"><h3>Featured <span>$99 a month</span></h3><ul><li>Top placement in the guide</li><li>A mention in Susan’s Weekly</li></ul></div>
-      </div>
-    </div>
-    <div class="formcard reveal">
-      <h3>List or sponsor</h3>
-      <p class="small">Tell us about your restaurant or business. We’ll reply by email.</p>
-      <form name="listing-request" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/" class="nf" data-thanks="listThanks">
-        <input type="hidden" name="form-name" value="listing-request">
-        <p class="hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-        <div class="g">
-          <div class="full"><label class="f" for="l-biz">Business name</label><input id="l-biz" name="business" required autocomplete="organization"></div>
-          <div><label class="f" for="l-name">Your name</label><input id="l-name" name="name" required autocomplete="name"></div>
-          <div><label class="f" for="l-email">Email</label><input id="l-email" type="email" name="email" required autocomplete="email"></div>
-          <div><label class="f" for="l-phone">Phone (optional)</label><input id="l-phone" type="tel" name="phone" autocomplete="tel"></div>
-          <div><label class="f" for="l-int">I’m interested in</label><select id="l-int" name="interest"><option>Free listing</option><option>Pro, $29 a month</option><option>Featured, $99 a month</option><option>Sponsoring the Weekly</option><option>Fixing my listing</option></select></div>
-          <div class="full"><label class="f" for="l-msg">Anything else? (optional)</label><textarea id="l-msg" name="message" rows="3"></textarea></div>
-        </div>
-        <button class="btn btn-accent" type="submit">Send</button>
-      </form>
-      <div id="listThanks" class="thanks" tabindex="-1" hidden>Thanks! We have your details and will be in touch by email.</div>
-    </div>
-  </div>
-</section>
-
-<section class="sec" id="faq" aria-labelledby="f-h">
-  <div class="wrap">
-    <span class="eyebrow">Good questions</span><h2 id="f-h" style="margin:8px 0 24px">Eating out in The Villages, answered</h2>
-    <div class="faq"><details><summary>Where should I eat in The Villages tonight?</summary><p>Start with the restaurant guide on this page. Filter by town square or plaza, cuisine and golf cart access, then tap Directions. For a lively night, pick a spot on Spanish Springs, Lake Sumter Landing or Brownwood Paddock Square, where there is free live music every night. Call ahead to confirm hours.</p></details>
-<details><summary>Which restaurants in The Villages can I reach by golf cart?</summary><p>Most restaurants in this guide are marked golf cart friendly. Turn on the Golf cart friendly filter to see only those spots, and check your route before you head out.</p></details>
-<details><summary>Is there free live music in The Villages?</summary><p>Yes. Spanish Springs Town Square, Lake Sumter Landing Market Square and Brownwood Paddock Square each host free live entertainment every night. See the official nightly lineup at thevillagesentertainment.com or read our town square live music guide.</p></details>
-<details><summary>When is the Brownwood Farmers Market?</summary><p>The Brownwood Farmers Market runs on Saturdays from 9am to 1pm at Brownwood Paddock Square.</p></details>
-<details><summary>Who is Susan Whitfield?</summary><p>Susan is a fictional Villages insider created by Eddie Allen Jr. of 1920 Studios. Her posts are written with AI and her photo is AI generated. The restaurants, events and links she shares are real.</p></details>
-<details><summary>How do I list or update my restaurant?</summary><p>Every restaurant can have a free listing. Pro is $29 a month and Featured is $99 a month. Use the form in the For restaurants section and we will follow up by email.</p></details></div>
-  </div>
-</section>
-
-<section class="sec" id="newsletter" style="padding-top:0">
-  <div class="wrap">
-    <div class="letter reveal">
-      <div><span class="eyebrow">Free every week</span><h2 style="margin-top:10px">Never wonder where to eat again.</h2><p class="lead" style="margin-top:12px">Get the Dining Digest: Susan’s favorite tables, what just opened, and what’s on the squares this weekend. One friendly email a week.</p></div>
-      <div><form name="dining-digest" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/" class="sub-form">
+<section style="padding-top:4px">
+  <div class="wrap news">
+    <h2>📬 The Villages Dining Digest</h2>
+    <p class="sub" style="margin-bottom:0">Get on the list for new spots, the best happy hours, and who's playing the squares. Free.</p>
+    <form name="dining-digest" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/" class="sub-form">
   <input type="hidden" name="form-name" value="dining-digest">
   <input type="hidden" name="source" value="footer">
   <p class="sub-hp"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
   <input type="text" name="name" placeholder="First name (optional)" autocomplete="given-name" aria-label="First name (optional)">
   <input type="email" name="email" placeholder="your@email.com" required autocomplete="email" aria-label="Email address">
-  <button type="submit">Sign me up</button>
-</form><p class="small" style="margin-top:10px">No spam. Unsubscribe any time.</p></div>
+  <button type="submit">Subscribe</button>
+</form>
+  </div>
+</section>
+
+<section style="padding-top:4px">
+  <div class="wrap">
+    <div style="background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 24px;display:flex;gap:22px;align-items:center;flex-wrap:wrap">
+      <img src="susan.jpg" alt="Susan, your Villages insider" width="150" height="150" style="width:150px;height:150px;border-radius:50%;object-fit:cover;border:4px solid var(--gold);flex-shrink:0;box-shadow:0 4px 14px rgba(11,61,92,.18)">
+      <div style="flex:1;min-width:250px">
+        <h2 style="margin-bottom:6px">Meet Susan &mdash; your Villages insider</h2>
+        <p style="color:var(--grey);font-size:16px;line-height:1.6;margin:0">Hi, I'm Susan, a fictional Villages insider created by Eddie Allen Jr. of 1920 Studios and written with AI. Picture a retired principal who swapped Ohio winters for golf carts, pickleball, and happy hours in The Villages. I've spent years getting to know every square, patio, and live-music night worth your time, and I'm the voice of this site and its weekly blog. When you want to know what's actually good &mdash; or who to call &mdash; I'm your neighbor.</p>
+      </div>
     </div>
   </div>
 </section>
-</main>
-<footer class="site-f">
+
+<footer>
   <div class="wrap">
-    <div class="cols">
-      <div>
-        <h4>The Villages Food</h4>
-        <p>An independent local guide made in Central Florida by Eddie Allen Jr. of <a href="https://1920studios.com/" target="_blank" rel="noopener">1920 Studios</a>. Not affiliated with The Villages developer. Always call ahead to confirm hours and details.</p>
-        <p style="margin-top:12px">Sister site: <a href="https://thevillagescatalogue.com/">The Villages Catalogue</a>, find trusted local pros.</p>
-      </div>
-      <div><h4>Explore</h4><ul><li><a href="/#restaurants">All restaurants</a></li><li><a href="/#tonight">Tonight on the squares</a></li>
-<li><a href="/town-square-live-music-guide.html">Live music guide</a></li><li><a href="/blog.html">The Villages Weekly</a></li></ul></div>
-      <div><h4>For businesses</h4><ul><li><a href="/#for-business">List your restaurant</a></li><li><a href="/#for-business">Sponsor the Weekly</a></li><li><a href="/#faq">Questions</a></li><li><a href="mailto:creative@1920studios.com">creative@1920studios.com</a></li></ul></div>
-    </div>
-    <div class="fine">Susan Whitfield is a fictional Villages insider created by Eddie Allen Jr. of 1920 Studios. Her posts are written with AI and her photo is AI generated. Photos: Spanish Springs and Lake Sumter Landing by Tetraeder, <a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license" target="_blank">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/Category:The_Villages,_Florida" rel="noopener" target="_blank">Wikimedia Commons</a>. &copy; 2026 The Villages Food.</div>
+    <b>The Villages Food</b> — a Needed · Usable · Income-generating local asset.<br>
+    Listings are researched from public sources and updated over time. Hours, ratings and specials change, so always call ahead. Susan is a fictional character written with AI by 1920 Studios.
   </div>
 </footer>
 
+<!-- modal -->
+<div class="modal" id="modal">
+  <div class="box">
+    <span class="x" onclick="closeModal()">×</span>
+    <h2>Claim your listing</h2>
+    <div class="sub">Pick a plan. Self-serve checkout via Stripe in the live version — your page upgrades instantly.</div>
+    <div class="tier">
+      <h3>Free <span class="price">$0</span></h3>
+      <ul><li>Basic listing: name, address, hours, map pin</li></ul>
+    </div>
+    <div class="tier">
+      <h3>Pro <span class="price">$29/mo</span></h3>
+      <ul><li>Menu, photo gallery, website &amp; phone links</li><li>Happy-hour specials shown in the finder</li></ul>
+    </div>
+    <div class="tier best">
+      <h3>Featured <span class="price">$99/mo</span></h3>
+      <ul><li>Everything in Pro, plus a gold "Featured" badge</li><li>Top placement in results &amp; category</li><li>One sponsored deal in the weekly Dining Digest</li></ul>
+    </div>
+    <button class="btn" style="margin-top:16px;width:100%" onclick="alert('Listing upgrades open soon. To claim your listing now, email creative@1920studios.com.');">Continue to checkout →</button>
+  </div>
+</div>
+
 <script>
+// ---------- real local data (verified Aug 2026) ----------
+const AREAS = ["Lake Sumter Landing","Brownwood Paddock Square","Spanish Springs"];
 let R = [
   {n:"The Angler's Club",c:"Fine Dining",a:"Lake Sumter Landing",r:4.7,p:"$$$",cart:true,tier:"free",o:null,close:null,hh:null,hhtxt:""},
   {n:"City Fire American Oven & Bar",c:"American",a:"Lake Sumter Landing",r:4.3,p:"$$",cart:true,tier:"free",o:null,close:null,hh:null,hhtxt:""},
@@ -348,92 +461,148 @@ let ENT = [
   {sq:"Brownwood Paddock Square",act:"Free live music every night",genre:'<a href="https://www.thevillagesentertainment.com/brownwood/" target="_blank" rel="noopener">See tonight\'s lineup →</a>'},
 ];
 
+// ---------- helpers ----------
+function now(){ return new Date(); }
+function curHour(){ const d=now(); return d.getHours()+d.getMinutes()/60; }
+function isOpen(x){ if(x.o==null) return false; const h=curHour(); return h>=x.o && h<x.close; }
+function inHH(x){ if(!x.hh) return false; const h=curHour(); return h>=x.hh[0] && h<x.hh[1]; }
+function fmtH(h){ const hh=Math.floor(h)%24; const ap=hh<12?"am":"pm"; let d=hh%12; if(d===0)d=12; return d+ap; }
+const filt={open:false,hh:false,cart:false};
+function tog(el){ const k=el.id.split('-')[1]; filt[k]=!filt[k]; el.classList.toggle('on'); render(); }
+
+// populate selects
+const areaSel=document.getElementById('area'), catSel=document.getElementById('cat');
+[...new Set(R.map(x=>x.a))].sort().forEach(a=>{const o=document.createElement('option');o.value=a;o.textContent="📍 "+a;areaSel.appendChild(o);});
+[...new Set(R.map(x=>x.c))].sort().forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent="🍽️ "+c;catSel.appendChild(o);});
+
+// entertainment
+document.getElementById('ent').innerHTML = ENT.map(e=>`
+  <div class="square">
+    <h3>${e.sq}</h3>
+    <div class="when">Nightly · 5–9pm (6–10 summer) · free</div>
+    <div class="act">🎵 ${e.act}</div>
+    <div class="genre">${e.genre}</div>
+  </div>`).join('');
+
 let NEWS = [
-  {title:"Tonight\u2019s entertainment on all three squares", date:"Official lineup", link:"https://www.thevillagesentertainment.com/nightly-entertainment/"},
-  {title:"Our guide to live music on the town squares", date:"Guide", link:"/town-square-live-music-guide.html"},
-  {title:"Brownwood Farmers Market, Saturdays 9am to 1pm", date:"Weekly", link:"https://www.thevillages.com/whats-new/health-wellness/visit-brownwood-farmers-market/"},
-  {title:"Market Nights on the squares, first full week each month", date:"Monthly", link:"https://www.thevillagesentertainment.com/hometown-market/"},
-  {title:"Local restaurant and dining news", date:"Villages-News", link:"https://www.villages-news.com/"},
+  {title:"Villages restaurant & dining news", date:"Villages-News", link:"https://www.villages-news.com/"},
+  {title:"Tonight's entertainment on all the squares", date:"Official", link:"https://www.thevillagesentertainment.com/nightly-entertainment/"},
+  {title:"Guide: live music on the town squares", date:"Our guide", link:"https://thevillagesfood.com/town-square-live-music-guide.html"},
+  {title:"The Villages Weekly — our local blog", date:"Weekly", link:"https://thevillagesfood.com/blog.html"},
+  {title:"Brownwood Farmers Market — Saturdays 9am–1pm", date:"Weekly", link:"https://www.thevillages.com/whats-new/health-wellness/visit-brownwood-farmers-market/"},
+  {title:"Market Nights on the squares — first full week each month", date:"Monthly", link:"https://www.thevillagesentertainment.com/hometown-market/"},
 ];
+function renderBuzz(){
+  document.getElementById('buzz').innerHTML = NEWS.slice(0,6).map(n=>
+    `<div class="bz"><div class="dt">${n.date||'Local'}</div><a href="${n.link||'#'}" target="_blank" rel="noopener">${n.title}</a></div>`).join('');
+}
+renderBuzz();
+
+
+// clock
+function tick(){
+  const d=now();
+  document.getElementById('clock').innerHTML = "🕐 "+d.toLocaleTimeString([], {hour:'numeric',minute:'2-digit'})+" · <b>"+R.length+" local spots</b>";
+}
+setInterval(tick,1000); tick();
+
+// render cards
+function render(){
+  const q=document.getElementById('q').value.toLowerCase();
+  const a=areaSel.value, c=catSel.value;
+  let list=R.filter(x=>{
+    if(q && !(x.n.toLowerCase().includes(q)||x.c.toLowerCase().includes(q))) return false;
+    if(a && x.a!==a) return false;
+    if(c && x.c!==c) return false;
+    if(filt.open && !isOpen(x)) return false;
+    if(filt.hh && !inHH(x)) return false;
+    if(filt.cart && !x.cart) return false;
+    return true;
+  });
+  // featured first, then rating
+  const rank={featured:0,pro:1,free:2};
+  list.sort((u,v)=> (rank[u.tier]-rank[v.tier]) || (v.r-u.r));
+  document.getElementById('count').textContent = list.length+" of "+R.length+" spots";
+  document.getElementById('none').style.display = list.length?'none':'block';
+  document.getElementById('grid').innerHTML = list.map(x=>{
+    const open=isOpen(x), hhnow=inHH(x);
+    const badge = x.tier==='featured'?'<div class="badge b-featured">★ Featured</div>': x.tier==='pro'?'<div class="badge b-pro">Pro</div>':'';
+    return `<div class="card ${x.tier==='featured'?'featured':''}">
+      ${badge}
+      <div class="cname">${x.n}</div>
+      <div class="meta">${x.c} · ${x.p} · ${x.a}</div>
+      <div class="row">
+        ${x.o!=null?`<span class="pill ${open?'open':'closed'}">${open?'● Open now':'● Closed'}</span>`:''}
+        <span class="stars">★ ${x.r.toFixed(1)}</span>
+        ${x.cart?'<span class="pill cart">🛺 Cart-accessible</span>':''}
+        ${hhnow?'<span class="pill hh">🍹 Happy hour NOW</span>':''}
+      </div>
+      <div class="hours">${x.o!=null?`Today: ${fmtH(x.o)} – ${fmtH(x.close)}`:`Hours vary — check before you ride over`}</div>
+      ${x.hh?`<div class="hhinfo">🍹 Happy hour: ${x.hhtxt}</div>`:''}
+    </div>`;
+  }).join('');
+}
+render();
+
+// modal + actions
+function openModal(){document.getElementById('modal').classList.add('show');}
+function closeModal(){document.getElementById('modal').classList.remove('show');}
+document.getElementById('modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal();});
+function subscribe(){
+  const e=document.getElementById('email').value;
+  if(e && e.includes('@')){alert("Demo: '"+e+"' would be added to the Dining Digest (Beehiiv) in the live site. 🎉");document.getElementById('email').value='';}
+  else alert("Please enter a valid email.");
+}
+
+// ---------- live data (optional) ----------
+// If the agent has produced restaurants.json next to this file, use it.
+// Falls back silently to the sample data above when offline / not present.
+fetch('restaurants.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{
+  if(!d) return;
+  if(Array.isArray(d.restaurants) && d.restaurants.length){
+    R = d.restaurants.map(x=>({
+      n:x.n, c:x.c||'Restaurant', a:x.a||x.addr||'The Villages',
+      r:x.r||0, p:x.p||'$$', cart:x.cart!==false,
+      tier:x.tier||'free', o:x.o!=null?x.o:11, close:x.close!=null?x.close:22,
+      hh:x.hh||null, hhtxt:x.hhtxt||''
+    }));
+    [...document.querySelectorAll('#area option')].slice(1).forEach(o=>o.remove());
+    [...document.querySelectorAll('#cat option')].slice(1).forEach(o=>o.remove());
+    [...new Set(R.map(x=>x.a))].sort().forEach(a=>{const o=document.createElement('option');o.value=a;o.textContent="📍 "+a;areaSel.appendChild(o);});
+    [...new Set(R.map(x=>x.c))].sort().forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent="🍽️ "+c;catSel.appendChild(o);});
+  }
+  if(Array.isArray(d.events) && d.events.length){
+    ENT = d.events.slice(0,3).map(e=>({sq:e.sq||'The Villages',act:e.act||'',genre:e.genre||''}));
+    document.getElementById('ent').innerHTML = ENT.map(e=>`
+      <div class="square"><h3>${e.sq}</h3><div class="when">Tonight · 5:00-9:00pm</div>
+      <div class="act">🎵 ${e.act}</div><div class="genre">${e.genre}</div></div>`).join('');
+  }
+  if(Array.isArray(d.updates) && d.updates.length){ UPDATES=d.updates; renderUpdates(); }
+  if(Array.isArray(d.news) && d.news.length){
+    NEWS = d.news.map(n=>({title:n.title, date:n.date||'', link:n.link||'#'}));
+    renderBuzz();
+  }
+  if(d.weather){document.getElementById('wx').innerHTML="☀️ Patio weather today: <b>"+d.weather.temp+"°"+(d.weather.unit||'F')+" · "+d.weather.short+"</b>";}
+  tick(); render();
+}).catch(()=>{});
+
+
 let UPDATES = [
-  {kind:"closing",text:"The Fenney Grill served its last meals on July 19. It was the first restaurant in the Fenney area, open since 2017.",link:"https://www.villages-news.com/"},
-  {kind:"news",text:"Brownwood Farmers Market runs Saturdays from 9am to 1pm",link:"https://www.thevillages.com/whats-new/health-wellness/visit-brownwood-farmers-market/"},
+  {kind:"closing",text:"The Fenney Grill served its last meals July 19 — first restaurant in the Fenney area, open since 2017",link:"https://www.villages-news.com/"},
+  {kind:"news",text:"Square music is on summer hours — 6 to 10 p.m. nightly through late September",link:"https://www.thevillagesentertainment.com/nightly-entertainment/"},
+  {kind:"news",text:"Brownwood Farmers Market runs Saturdays 9am–1pm all summer",link:"https://www.thevillages.com/whats-new/health-wellness/visit-brownwood-farmers-market/"},
   {kind:"news",text:"Market Nights return the first full week of each month on all three squares",link:"https://www.thevillagesentertainment.com/hometown-market/"},
 ];
+function renderUpdates(){
+  const map={opening:["t-open","Opening"],closing:["t-close","Closing"],correction:["t-fix","Correction"],news:["t-news","News"]};
+  const el=document.getElementById('ups'); if(!el) return;
+  el.innerHTML = UPDATES.slice(0,8).map(u=>{const m=map[u.kind]||map.news;
+    return `<div class="up"><span class="tag ${m[0]}">${m[1]}</span><a href="${u.link||'#'}" target="_blank" rel="noopener">${u.text}</a></div>`;}).join('');
+}
+renderUpdates();
 
-const SQ=["Spanish Springs","Lake Sumter Landing","Brownwood Paddock Square"];
-const ENTIMG={"Spanish Springs":"/photo-spanish-springs-day.jpg","Lake Sumter Landing":"/photo-lake-sumter-pier.jpg"};
-const clean=s=>String(s==null?'':s).replace(/\s*\u2014\s*/g,', ').replace(/(\d)\s*\u2013\s*(\d)/g,'$1 to $2').replace(/\s*\u2013\s*/g,', ');
-const esc=s=>clean(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-function go(h){const el=document.querySelector(h);if(el)el.scrollIntoView({behavior:'smooth'});render();}
-function hours(x){if(x.o==null)return null;const d=new Date(),h=d.getHours()+d.getMinutes()/60;return h>=x.o&&h<x.close;}
-const F={cart:false,all:false};
-const qEl=document.getElementById('q'),aEl=document.getElementById('area'),cEl=document.getElementById('cat');
-function fill(){
-  [...aEl.querySelectorAll('option')].slice(2).forEach(o=>o.remove());[...cEl.querySelectorAll('option')].slice(1).forEach(o=>o.remove());
-  [...new Set(R.map(x=>x.a))].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=clean(v);aEl.appendChild(o);});
-  [...new Set(R.map(x=>x.c))].sort().forEach(v=>{const o=document.createElement('option');o.value=v;o.textContent=clean(v);cEl.appendChild(o);});
-}
-function render(){
-  const q=qEl.value.trim().toLowerCase(),a=aEl.value,c=cEl.value;
-  const rank={featured:0,pro:1,free:2};
-  let L=R.filter(x=>{
-    if(a==='squares'){if(!SQ.includes(x.a))return false;}
-    else if(a&&x.a!==a)return false;
-    if(c&&x.c!==c)return false;
-    if(F.cart&&!x.cart)return false;
-    if(q&&!(x.n+' '+x.c+' '+x.a).toLowerCase().includes(q))return false;
-    return true;}).sort((u,v)=>((rank[u.tier]??2)-(rank[v.tier]??2))||((v.r||0)-(u.r||0)));
-  const total=L.length,show=(F.all||q||a||c||F.cart)?L:L.slice(0,12);
-  document.getElementById('count').textContent=total+(total===1?' restaurant':' restaurants');
-  document.getElementById('none').hidden=total>0;
-  document.getElementById('moreBtn').parentElement.hidden=show.length>=total;
-  document.getElementById('grid').innerHTML=show.map(x=>{
-    const op=hours(x);const map='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(clean(x.n)+' '+clean(x.a)+' The Villages FL');
-    const feat=x.tier==='featured';
-    return `<article class="card${feat?' feat':''}">${feat?'<span class="tier">Featured</span>':x.tier==='pro'?'<span class="tier">Pro</span>':''}
-      <h3>${esc(x.n)}</h3>
-      <div class="meta">${esc(x.c)} \u00b7 ${esc(x.a)}${x.p?' \u00b7 '+esc(x.p):''}</div>
-      <div class="tags">${x.r?`<span class="tag"><span class="stars">\u2605</span> ${x.r}</span>`:''}${x.cart?'<span class="tag">Golf cart friendly</span>':''}${op===true?'<span class="tag ok">Open now</span>':op===false?'<span class="tag no">Closed now</span>':''}</div>
-      ${x.hhtxt?`<div class="note">${esc(x.hhtxt)}</div>`:''}
-      <div class="actions"><a class="pri" href="${map}" target="_blank" rel="noopener">Directions</a><a href="${map}" target="_blank" rel="noopener">Hours and reviews</a></div>
-    </article>`;}).join('');
-}
-function renderEnt(){
-  document.getElementById('ent').innerHTML=ENT.map(e=>{
-    const img=ENTIMG[e.sq];const m=String(e.genre||'').match(/href="([^"]+)"/);const link=m?m[1]:'https://www.thevillagesentertainment.com/nightly-entertainment/';
-    return `<a class="tile${img?'':' plain'}" href="${link}" target="_blank" rel="noopener">${img?`<img src="${img}" alt="${esc(e.sq)} in The Villages" loading="lazy">`:''}
-      <div class="in"><h3>${esc(e.sq)}</h3><p>${esc(e.act)}</p><span class="go">See tonight\u2019s lineup</span></div></a>`;}).join('');
-}
-function renderBuzz(){document.getElementById('buzz').innerHTML=NEWS.slice(0,6).map(n=>`<a class="li" href="${n.link||'#'}"${/^https?:/.test(n.link)?' target="_blank" rel="noopener"':''}><span class="k">${esc(n.date||'Local')}</span><b>${esc(n.title)}</b></a>`).join('');}
-function renderUpdates(){const k={opening:'Opening',closing:'Closing',correction:'Fix',news:'News'};
-  document.getElementById('ups').innerHTML=UPDATES.slice(0,6).map(u=>`<a class="li" href="${u.link||'#'}" target="_blank" rel="noopener"><span class="k">${k[u.kind]||'News'}</span><b>${esc(u.text)}</b></a>`).join('');}
-function postId(p){return 'post-'+(p.image&&p.image.match(/\d{4}-\d\d-\d\d/)?p.image.match(/\d{4}-\d\d-\d\d/)[0]:String(p.title).toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,40));}
-fetch('/blog.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(b=>{
-  const P=(b&&b.posts||[]).slice(0,3);if(!P.length){document.getElementById('weekly').hidden=true;return;}
-  document.getElementById('posts').innerHTML=P.map(p=>`<a class="post-card" href="/blog.html#${postId(p)}">${p.image?`<img src="/${p.image}" alt="" loading="lazy">`:''}<div class="in"><span class="d">${esc(String(p.date||'').split('\u00b7')[0])}</span><h3>${esc(p.title)}</h3></div></a>`).join('');
-}).catch(()=>{});
-document.getElementById('t-cart').onclick=e=>{F.cart=!F.cart;e.currentTarget.setAttribute('aria-pressed',F.cart);render();};
-document.getElementById('moreBtn').onclick=()=>{F.all=true;render();};
-qEl.addEventListener('input',render);aEl.addEventListener('change',render);cEl.addEventListener('change',render);
-document.querySelectorAll('.quick button').forEach(b=>b.onclick=()=>{qEl.value=b.dataset.q;go('#restaurants');});
-fill();render();renderEnt();renderBuzz();renderUpdates();
-const ld={"@context":"https://schema.org","@type":"ItemList","name":"Restaurants in The Villages, Florida","itemListElement":R.map((x,i)=>({"@type":"ListItem","position":i+1,"item":{"@type":"Restaurant","name":clean(x.n),"servesCuisine":clean(x.c),"priceRange":x.p||undefined,"address":{"@type":"PostalAddress","addressLocality":"The Villages","addressRegion":"FL","streetAddress":clean(x.a)}}}))};
-const s=document.createElement('script');s.type='application/ld+json';s.textContent=JSON.stringify(ld);document.head.appendChild(s);
 </script>
-<script>
-document.querySelectorAll('form.nf').forEach(function(f){
-  f.addEventListener('submit',function(e){
-    e.preventDefault();
-    var b=f.querySelector('button[type=submit]');var t=b?b.textContent:'';if(b){b.disabled=true;b.textContent='Sending...';}
-    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
-    .then(function(r){if(!r.ok)throw 0;var ok=document.getElementById(f.dataset.thanks);f.hidden=true;if(ok){ok.hidden=false;ok.focus();}})
-    .catch(function(){if(b){b.disabled=false;b.textContent=t;}var m=f.querySelector('.sub-err');if(!m){m=document.createElement('div');m.className='sub-err';f.appendChild(m);}m.textContent='That did not go through. Please try again, or email creative@1920studios.com.';});
-  });
-});
-var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}})},{rootMargin:'0px 0px -60px 0px'}):null;
-document.querySelectorAll('.reveal').forEach(function(el){io?io.observe(el):el.classList.add('in');});
-</script>
+
 <script id="sub-js">
 function subToggle(show){var p=document.getElementById('subscribe');if(!p)return;if(show===undefined)show=p.hidden;p.hidden=!show;if(show){var e=p.querySelector('input[type=email]');if(e)setTimeout(function(){e.focus()},50);}}
 document.addEventListener('submit',function(ev){var f=ev.target;if(!f.classList||!f.classList.contains('sub-form'))return;ev.preventDefault();
