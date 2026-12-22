@@ -104,7 +104,7 @@ function render(b){
   const s=document.createElement('script');s.type='application/ld+json';s.textContent=JSON.stringify(ld);document.head.appendChild(s);
   if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)setTimeout(()=>el.scrollIntoView(),50);}
 }
-fetch('/blog.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(render).catch(()=>render(null));
+Promise.all(['/blog.json','/recaps.json'].map(u=>fetch(u,{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null))).then(a=>{const t=p=>Date.parse(String(p.date||'').split('\u00b7')[0])||0;return {posts:a.flatMap(b=>(b&&b.posts)||[]).map((p,i)=>[p,i]).sort((x,y)=>t(y[0])-t(x[0])||x[1]-y[1]).map(x=>x[0])};}).then(render).catch(()=>render(null));
 </script>
 <script>
 function subToggle(show){var p=document.getElementById('subscribe');if(!p)return;if(show===undefined)show=p.hidden;p.hidden=!show;document.body.style.overflow=show?'hidden':'';if(show){var e=p.querySelector('input[type=email]');if(e)setTimeout(function(){e.focus()},60);}}
